@@ -1,16 +1,15 @@
-## Hi there 👋
+## <img src="https://flagcdn.com/w40/pl.png" height="24"> [PL] O mnie
+- 🔧 Robię vibecoded programy, głównie w **C# + WPF**
+- 🔧 
+- 🎥 Benchmarki sprzętu na [YouTube](https://www.youtube.com/@kubuniuBenchmarks)
 
-<!--
-**kubuniuuu/kubuniuuu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## <img src="https://flagcdn.com/gb.svg" height="24" alt="GB"> [EN] About me
+- 🔧 I do vibecoded apps when im bored, mostly based on **C# + WPF**
+- 🎥 I also do benchmarks on [YouTube](https://www.youtube.com/@kubuniuBenchmarks)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+## 📦 Projekty / Projects
+| Projekt | Opis |
+|---|---|
+| [kubuniu's DDR4 XMP Editor](https://github.com/kubuniuuu/kubuniu-s-DDR4-DDR5-XMP-Editor) | Edytor SPD/XMP DDR4/DDR5 |

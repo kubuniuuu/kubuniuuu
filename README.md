@@ -1,6 +1,5 @@
 ## <img src="https://flagcdn.com/w40/pl.png" height="24"> [PL] O mnie
 - 🔧 Robię vibecoded programy, głównie w **C# + WPF**
-- 🔧 
 - 🎥 Benchmarki sprzętu na [YouTube](https://www.youtube.com/@kubuniuBenchmarks)
 
 
